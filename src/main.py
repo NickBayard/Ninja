@@ -1,5 +1,6 @@
 import argparse
 from config import Config
+from nma_site import Site
 
 
 def get_args():
@@ -14,7 +15,8 @@ def get_args():
     return parser.parse_args()
 
 def main(config: Config):
-    print(config)
+    site = Site(config.site_config)
+    site.run()
 
 if __name__ == '__main__':
     args = get_args()

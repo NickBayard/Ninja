@@ -1,0 +1,5 @@
+--- !Config
+site_config:
+  !SiteConfig
+  email: foo@abc.com
+  password: foobar
